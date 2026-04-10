@@ -7,13 +7,12 @@
 - [[AWS Architecture]]
    - [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#prerequisites)
    - [Implementation Steps](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#implementation-steps)
-
-- ## [[DevOps Infrastructure]]
+- [[DevOps Infrastructure]]
    - [Cognito Setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/DevOps-Infrastructure#cognito-setup)
    - [S3 Setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/DevOps-Infrastructure#s3-setup)
    - [DynamoDB setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Devops-Infrastructure#dynamodb-setup)
 
-- ## [[Frontend Overview and Components]]
+- [[Frontend Overview and Components]]
    - [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Frontend-Architecture-and-Core-Components#overview)
    - [Set Up](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Frontend-Architecture-and-Core-Components#set-up)
    - [Implementation / Structure](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Frontend-Architecture-and-Core-Components#implementation-/-structure)
