@@ -1,3 +1,4 @@
+# GET /health
 ### Overview
 Checks the availability of dependent AWS services and reports the per-service status.
 
