@@ -1,46 +1,39 @@
-- ### [[Image Gallery Architecture and Tech Stack]]
-
+- ## [[Image Gallery Architecture and Tech Stack]]
    - [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Image-Gallery-Architecture-and-Tech-Stack#overview)
    - [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Image-Gallery-Architecture-and-Tech-Stack#prerequisites)
    - [Implementation / Tech Stack](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Image-Gallery-Architecture-and-Tech-Stack#implementation--tech-stack)
 
 
-- [[AWS Architecture]]
+- ##[[AWS Architecture]]
    - [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#prerequisites)
    - [Implementation Steps](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#implementation-steps)
 
-# [[DevOps Infrastructure]]
-- [Cognito Setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/DevOps-Infrastructure#cognito-setup)
-- [S3 Setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/DevOps-Infrastructure#s3-setup)
-- [DynamoDB setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Devops-Infrastructure#dynamodb-setup)
+- ## [[DevOps Infrastructure]]
+   - [Cognito Setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/DevOps-Infrastructure#cognito-setup)
+   - [S3 Setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/DevOps-Infrastructure#s3-setup)
+   - [DynamoDB setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Devops-Infrastructure#dynamodb-setup)
 
-# [[Frontend Overview and Components]]
-- [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Frontend-Architecture-and-Core-Components#overview)
-- [Set Up](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Frontend-Architecture-and-Core-Components#set-up)
-- [Implementation / Structure](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Frontend-Architecture-and-Core-Components#implementation-/-structure)
-
-
-
-# [[Backend Documentation]]
-- [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Backend-Documentation#overview)
-- [Core Image API Endpoints](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Backend-Documentation#core-image-api-endpoints)
+- ## [[Frontend Overview and Components]]
+   - [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Frontend-Architecture-and-Core-Components#overview)
+   - [Set Up](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Frontend-Architecture-and-Core-Components#set-up)
+   - [Implementation / Structure](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Frontend-Architecture-and-Core-Components#implementation-/-structure)
 
 
 
-
-# [[Rekog Documentation]]
-- [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Rekog-Documentation#overview)
-- [Core Components](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Rekog-Documentation#core-components)
-
+- ## [[Backend Documentation]]
+   - [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Backend-Documentation#overview)
+   - [Core Image API Endpoints](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Backend-Documentation#core-image-api-endpoints)
 
 
------
-# [[Testing and Team Synchronization]]
-- [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Testing-Framework-and-Team-Synchronization#overview)
-- [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Testing-Framework-and-Team-Synchronization#prerequisites)
-- [Implementation/Steps](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Testing-Framework-and-Team-Synchronization#implementation--steps)
 
 
------
+- ## [[Rekog Documentation]]
+   - [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Rekog-Documentation#overview)
+   - [Core Components](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Rekog-Documentation#core-components)
 
-# [Contributors]()
+- ## [[Testing and Team Synchronization]]
+   - [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Testing-Framework-and-Team-Synchronization#overview)
+   - [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Testing-Framework-and-Team-Synchronization#prerequisites)
+   - [Implementation/Steps](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Testing-Framework-and-Team-Synchronization#implementation--steps)
+
+- ## [Contributors]()
