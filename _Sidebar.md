@@ -1,4 +1,4 @@
-- [[Image Gallery Architecture and Tech Stack]]
+- ### [[Image Gallery Architecture and Tech Stack]]
 
    - [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Image-Gallery-Architecture-and-Tech-Stack#overview)
    - [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Image-Gallery-Architecture-and-Tech-Stack#prerequisites)
