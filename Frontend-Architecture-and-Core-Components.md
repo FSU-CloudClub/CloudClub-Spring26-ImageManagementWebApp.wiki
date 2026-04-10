@@ -7,15 +7,15 @@ The frontend is built as a single-page application (SPA) using React, structured
 
 ----
 # Set up
-- **AWS Amplify Library:** Installed via npm install aws-amplify @aws-amplify/ui-react.
-- **Environment Variables:** Correctly configured aws-exports.js or amplifyconfiguration.json containing User Pool and API Gateway endpoints.
-- **IAM Permissions:** The Lambda function generating URLs must have s3:PutObject and s3:GetObject permissions.
+- **AWS Amplify Library:** Installed via `npm install aws-amplify @aws-amplify/ui-react`.
+- **Environment Variables:** Correctly configured `aws-exports.js` or `amplifyconfiguration.json` containing User Pool and API Gateway endpoints.
+- **IAM Permissions:** The Lambda function generating URLs must have `s3:PutObject` and `s3:GetObject` permissions.
 
 # Implementation / Structure
 ### 1. Project Directory Layout: 
 The project follows a standard modular hierarchy to separate UI logic from business logic:
-- **Components:** Small, reusable UI elements (e.g., ImageCard, NavBar, UploadButton).
-- **Screens:** Top-level views representing application states (e.g., LoginScreen, GalleryView, UploadDashboard).
+- **Components:** Small, reusable UI elements (e.g., `ImageCard`, `NavBar`, `UploadButton`).
+- **Screens:** Top-level views representing application states (e.g., `LoginScreen`, `GalleryView`, `UploadDashboard`).
 - **Services:** Logic for handling external communication, such as API Gateway requests and authentication triggers.
 - **Utilities:** Helper functions for non-UI tasks like date formatting or global notification triggers.
 ### 2. AWS Amplify Integration 
