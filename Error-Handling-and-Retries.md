@@ -8,7 +8,7 @@ The system improves reliability by handling transient AWS failures with bounded 
 - Structured logging enabled
 - Rekognition permissions available
 
-### Implementation/Steps
+### Implementation/Steps:
 1. The system classifies errors as retryable or non-retryable.
 2. The system retries transient failures using exponential backoff with jitter.
 3. The system centralizes retry logic across all Rekognition calls.
@@ -16,8 +16,8 @@ The system improves reliability by handling transient AWS failures with bounded 
 5. The system logs request ID, S3 location, attempt count, and error details.
 6. The system preserves normal behavior for successful executions.
 
-### Key Takeaways
-Retry logic targets only transient failures.
-Bounded retries prevent cascading failures.
-Structured errors protect downstream consumers.
-Centralized handling ensures consistent behavior.
+### Key Takeaways:
+- Retry logic targets only transient failures.
+- Bounded retries prevent cascading failures.
+- Structured errors protect downstream consumers.
+- Centralized handling ensures consistent behavior.
