@@ -55,6 +55,8 @@ The goal of this project was to transform the student experience, turning academ
 
 -----
 # Rekog Documentation
+- [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Rekog-Documentation#overview)
+- [Core Components](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Rekog-Documentation#core-components)
 
 
 
