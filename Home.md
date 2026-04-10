@@ -77,7 +77,7 @@ The goal of this project was to transform the student experience, turning academ
 **This project is the culmination of 40 students' time, energy, and hard work.**
 
 ### Project Lead and Coordinator:
-- **Carter Rudolph | [CarterRudolph2005](https://github.com/CarerRudolph2005)**
+- **Carter Rudolph | [CarterRudolph2005](https://github.com/CarterRudolph2005)**
 
 ### Frontend:
 - **Melissa Rodriguez | [MelissaR-21](https://github.com/MelissaR-21) (Project Manager)**
