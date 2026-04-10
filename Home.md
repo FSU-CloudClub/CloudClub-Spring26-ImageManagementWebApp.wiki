@@ -95,7 +95,7 @@ The goal of this project was to transform the student experience, turning academ
 - Harsh Thakor | [Harshthakor04](https://github.com/Harshthakor04)
 - Mikhail Sautkin | [msautkin](https://github.com/msautkin)
 - Tyler Miller | [bossatron187](https://github.com/bossatron187)
-- Natasha Lopez | [natashamlopex](https://github.com/natashamlopex)
+- Natasha Lopez | [natashamlopez](https://github.com/natashamlopez)
 - Santiago Gonzales | [santiagonza21](https://github.com/santiagonza21)
 - James Oram | [spatgetto](https://github.com/spatgetto)
 - Sofie Szkezak | [sszlezak](https://github.com/sszlezak)
