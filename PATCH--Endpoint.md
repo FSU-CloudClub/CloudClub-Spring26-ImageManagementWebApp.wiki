@@ -1,3 +1,4 @@
+#PATCH /update-metadata
 ### Overview
 Update the tags or description associated with an existing image.  
 
@@ -10,8 +11,8 @@ Update the tags or description associated with an existing image.
 
 ### Implementation / Steps
 1. Parse and validate the request body.
-2. Identify the target item using userId and imageId.
-3. Update the tags attribute in DynamoDB.
+2. Identify the target item using `userId` and `imageId`.
+3. Update the `tags` attribute in DynamoDB.
 4. Return a success response.
 
 ### Key Takeaways
