@@ -9,7 +9,7 @@ The system evaluates uploaded images for unsafe content using Rekognition modera
 - Agreement on the moderation policy behavior
 
 ### Implementation/Steps:
-1. The system invokes detect_moderation_labels alongside label detection.
+1. The system invokes `detect_moderation_labels` alongside label detection.
 2. The system normalizes moderation labels and sorts them by confidence.
 3. The system sets a flagged state when moderation thresholds are met.
 4. The system blocks flagged images by returning a structured response.
