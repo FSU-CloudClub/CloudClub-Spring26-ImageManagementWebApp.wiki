@@ -1,3 +1,4 @@
+# DELETE /image/{imageId}
 ### Overview
 Validates the image’s UUID and then deletes the image and corresponding metadata from S3 and DynamoDB.
 
