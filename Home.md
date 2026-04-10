@@ -118,7 +118,7 @@ The goal of this project was to transform the student experience, turning academ
 
 
 ### Documentation:
-- **Miles Goldberger | [goldy4719](www.github.com/goldy4719) (Project Manager)** 
+- **Miles Goldberger | [goldy4719](https://github.com/goldy4719) (Project Manager)** 
 - Mónica Burgos Chapparro | monica-burgos
 - James Oran | spatgetto
 - Javier Garcia-Lopez | JaviG-L
