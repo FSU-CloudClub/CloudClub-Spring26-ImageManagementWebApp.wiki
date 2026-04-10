@@ -1,3 +1,4 @@
+# GET /images
 ### Overview
 Retrieve all images for the authenticated user, including metadata and download URLs.
 
