@@ -1,10 +1,10 @@
-- ## [[Image Gallery Architecture and Tech Stack]]
+- [[Image Gallery Architecture and Tech Stack]]
    - [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Image-Gallery-Architecture-and-Tech-Stack#overview)
    - [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Image-Gallery-Architecture-and-Tech-Stack#prerequisites)
    - [Implementation / Tech Stack](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Image-Gallery-Architecture-and-Tech-Stack#implementation--tech-stack)
 
 
-- ##[[AWS Architecture]]
+- [[AWS Architecture]]
    - [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#prerequisites)
    - [Implementation Steps](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#implementation-steps)
 
