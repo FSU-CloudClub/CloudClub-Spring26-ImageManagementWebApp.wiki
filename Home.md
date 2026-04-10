@@ -42,7 +42,7 @@ The goal of this project was to transform the student experience, turning academ
 - [DynamoDB setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Devops-Infrastructure#dynamodb-setup)
 
 -----
-# Frontend Overview and Components
+# Frontend Architecture and Core Components
 - [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Frontend-Architecture-and-Core-Components#overview)
 - [Set Up](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Frontend-Architecture-and-Core-Components#set-up)
 - [Implementation / Structure](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Frontend-Architecture-and-Core-Components#implementation-/-structure)
