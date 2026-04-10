@@ -22,11 +22,11 @@ The goal of this project was to transform the student experience, turning academ
 
 -------
 
-# Project Components
+# Image Gallery Architecture and Tech Stack
 
-- [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/_new#overview)
-- [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/_new#prerequisites)
-- [Implementation / Tech Stack](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/_new#implementation--tech-stack)
+- [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Image-Gallery-Architecture-and-Tech-Stack#overview)
+- [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Image-Gallery-Architecture-and-Tech-Stack#prerequisites)
+- [Implementation / Tech Stack](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Image-Gallery-Architecture-and-Tech-Stack#implementation--tech-stack)
 
 -----
 
