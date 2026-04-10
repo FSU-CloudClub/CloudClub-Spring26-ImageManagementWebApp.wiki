@@ -63,7 +63,7 @@ The goal of this project was to transform the student experience, turning academ
 
 
 -----
-# Testing and Team Synchronization
+# Testing Framework and Team Synchronization
 - [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Testing-Framework-and-Team-Synchronization#overview)
 - [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Testing-Framework-and-Team-Synchronization#prerequisites)
 - [Implementation/Steps](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Testing-Framework-and-Team-Synchronization#implementation--steps)
