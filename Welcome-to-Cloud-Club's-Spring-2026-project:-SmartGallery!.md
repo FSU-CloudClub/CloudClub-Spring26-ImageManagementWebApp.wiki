@@ -16,4 +16,4 @@ The goal of this project was to transform the student experience, turning academ
 
 # [[Project Scope]]
 
-- ## [[Poject Scope#Functionality]]
+- ## [[Project Scope#Functionality]]
