@@ -1,4 +1,3 @@
-
 This section outlines the React application structure and the integration patterns used to securely communicate with AWS backend services.
 
 -----
