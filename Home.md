@@ -75,20 +75,53 @@ The goal of this project was to transform the student experience, turning academ
 
 **This project is the culmination of 40 students' time, energy, and hard work.**
 
-### Frontend:
+### Project Lead and Coordinator:
+- **Carter Rudolph**
 
+### Frontend:
+- **Melissa Rodriguez | MelissaR-21 (Project Manager)**
+- **Nikki Zahedi | nikzahhh1 (Project Manager)**
+- Cooper Wherley | Wherleybird
+- Jaliah Meade | liahmeade
+- Kenneth Rodriguez | Kxr23
+- Shib Behera | starfox19
+- Courtney Stokes | courtzcorner
+- Bianca Belvins | nahible
 
 ### Backend:
-
+- **Quang Minh Nguyen | QuangMinhNguyen27405 (Project Manager)**
+- Colin Garbutt | cggarbutt
+- Harsh Thakor | Harshthakor04
+- Mikhail Sautkin | msautkin
+- Tyler Miller | bossatron187
+- Natasha Lopez | natashamlopex
+- Santiago Gonzales | santiagonza21
+- James Oram | spatgetto
+- Sofie Szkezak | sszlezak
 
 ### Rekognition/ML:
+- **William Brandon | TheFunnyPastry (Project Manager)**
+- Sebastian Davalos | Chumboooo
+- Tucker Ball | ThatTower
+- Parker Lee | pjlee03
+
 
 
 ### DevOps:
+- **Tyler Sibley | tylersibley (Project Manager)**
+- **Jorge Fraile Perez | Jfraile05 (Project Manager)**
+- Schneider Philogene | LeSchneider23
+- Amy Chen | Amy-01999
+- Avrey Johns | JohnsAvrey
+- Alex Smith | alexbsmith
+- Colton Bregoff | cbregoffid
 
 
 ### Documentation:
-
+- **Miles Goldberger | goldy4719 (Project Manager)** 
+- Mónica Burgos Chapparro | monica-burgos
+- James Oran | spatgetto
+- Javier Garcia-Lopez | JaviG-L
 
 
 
