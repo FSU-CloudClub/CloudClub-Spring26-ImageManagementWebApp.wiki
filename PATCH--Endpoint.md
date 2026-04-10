@@ -1,4 +1,4 @@
-#PATCH /update-metadata
+# PATCH /update-metadata
 ### Overview
 Update the tags or description associated with an existing image.  
 
