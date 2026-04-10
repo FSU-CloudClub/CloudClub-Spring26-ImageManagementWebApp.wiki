@@ -16,4 +16,7 @@ The goal of this project was to transform the student experience, turning academ
 
 # [[Project Scope]]
 
-- ## [[Project Scope#Functionality]]
+- ## [Functionality](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Project-Scope#functionality)
+- ## [Use Cases and Audience](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Project-Scope#use-cases-and-audience)
+- ## [Security and Infrastructure](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Project-Scope#security-and-infrastructure)
+
