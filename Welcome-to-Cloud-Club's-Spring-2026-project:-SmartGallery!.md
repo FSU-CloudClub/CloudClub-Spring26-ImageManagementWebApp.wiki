@@ -35,9 +35,9 @@ The goal of this project was to transform the student experience, turning academ
 - [Implementation Steps](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#implementation-steps)
 -------
 # DevOps Documentation
-- [Cognito Setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/_new#cognito-setup)
-- [S3 Setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/_new#s3-setup)
-- [DynamoDB setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/_new#dynamodb-setup)
+- [Cognito Setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/DevOps-Infrastructure#cognito-setup)
+- [S3 Setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/DevOps-Infrastructure#s3-setup)
+- [DynamoDB setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Devops-Infrastructure#dynamodb-setup)
 
 -----
 # Frontend Overview and Components
