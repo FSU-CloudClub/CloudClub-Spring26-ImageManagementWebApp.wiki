@@ -48,6 +48,8 @@ The goal of this project was to transform the student experience, turning academ
 
 -----
 # Backend Documentation
+- [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Backend-Documentation#overview)
+- [Core Image API Endpoints](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Backend-Documentation#core-image-api-endpoints)
 
 
 
