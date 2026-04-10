@@ -27,7 +27,7 @@ This service provides a REST API for managing user-uploaded images. Metadata is 
 
 ## [[GET Images Endpoint]]
 
-## [[PATCH Endpoint]]
+## [PATCH Endpoint](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/PATCH--Endpoint)
 
 
 ## [[DELETE /image/{imageId}]]
