@@ -38,7 +38,7 @@
    - [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Rekog-Documentation#overview)
    - [Core Components](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Rekog-Documentation#core-components)
 
-- ### [[Testing and Team Synchronization]]
+- ### [[Testing Framework and Team Synchronization]]
    - [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Testing-Framework-and-Team-Synchronization#overview)
    - [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Testing-Framework-and-Team-Synchronization#prerequisites)
    - [Implementation/Steps](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Testing-Framework-and-Team-Synchronization#implementation--steps)
