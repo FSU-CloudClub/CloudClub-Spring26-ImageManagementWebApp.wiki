@@ -23,11 +23,11 @@ This service provides a REST API for managing user-uploaded images. Metadata is 
 
 # Core Image API Endpoints
 
-## [[GET /images/{imageId}]]
+## [[GET Image Endpoint]]
 
-## [[GET /images]]
+## [[GET Images Endpoint]]
 
-## [[PATCH /update-metadata]]
+## [[PATCH Endpoint]]
 
 
 ## [[DELETE /image/{imageId}]]
