@@ -20,3 +20,7 @@ The goal of this project was to transform the student experience, turning academ
 - ## [Use Cases and Audience](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Project-Scope#use-cases-and-audience)
 - ## [Security and Infrastructure](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Project-Scope#security-and-infrastructure)
 
+# [[AWS Architecture]]
+- ## [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#prerequisites)
+- ## [Implementation Steps](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#implementation-steps)
+
