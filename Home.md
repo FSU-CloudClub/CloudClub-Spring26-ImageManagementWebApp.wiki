@@ -1,4 +1,4 @@
-Welcome to Cloud Club's Spring 2026 project: SmartGallery!
+# Welcome to Cloud Club's Spring 2026 project: SmartGallery!
 
 Founded in Fall 2024, the AWS Cloud Club at Florida State University bridges computer science fundamentals and real-world applications, currently empowering a growing community of 50 members. The club’s mission is to broaden access to cloud education by providing FSU students with the technical knowledge required to navigate modern AWS environments. 
 
