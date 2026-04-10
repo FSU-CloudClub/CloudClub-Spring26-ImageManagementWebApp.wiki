@@ -76,52 +76,52 @@ The goal of this project was to transform the student experience, turning academ
 **This project is the culmination of 40 students' time, energy, and hard work.**
 
 ### Project Lead and Coordinator:
-- **Carter Rudolph**
+- **Carter Rudolph | [CarterRudolph2005](https://github.com/CarerRudolph2005)**
 
 ### Frontend:
-- **Melissa Rodriguez | MelissaR-21 (Project Manager)**
-- **Nikki Zahedi | nikzahhh1 (Project Manager)**
-- Cooper Wherley | Wherleybird
-- Jaliah Meade | liahmeade
-- Kenneth Rodriguez | Kxr23
-- Shib Behera | starfox19
-- Courtney Stokes | courtzcorner
-- Bianca Belvins | nahible
+- **Melissa Rodriguez | [MelissaR-21](https://github.com/MelissaR-21) (Project Manager)**
+- **Nikki Zahedi | [nikzahhh1](https://github.com/nikzahhh1) (Project Manager)**
+- Cooper Wherley | [Wherleybird](https://github.com/Wherleybird)
+- Jaliah Meade | [liahmeade](https://github.com/liahmeade)
+- Kenneth Rodriguez | [Kxr23](https://github.com/Kxr23)
+- Shib Behera | [starfox19](https://github.com/starfox19)
+- Courtney Stokes | [courtzcorner](https://github.com/courtzcorner)
+- Bianca Belvins | [nahible](https://github.com/nahible)
 
 ### Backend:
-- **Quang Minh Nguyen | QuangMinhNguyen27405 (Project Manager)**
-- Colin Garbutt | cggarbutt
-- Harsh Thakor | Harshthakor04
-- Mikhail Sautkin | msautkin
-- Tyler Miller | bossatron187
-- Natasha Lopez | natashamlopex
-- Santiago Gonzales | santiagonza21
-- James Oram | spatgetto
-- Sofie Szkezak | sszlezak
+- **Quang Minh Nguyen | [QuangMinhNguyen27405](https://github.com/QuangMinhNguyen27405) (Project Manager)**
+- Colin Garbutt | [cggarbutt](https://github.com/cggarbutt)
+- Harsh Thakor | [Harshthakor04](https://github.com/Harshthakor04)
+- Mikhail Sautkin | [msautkin](https://github.com/msautkin)
+- Tyler Miller | [bossatron187](https://github.com/bossatron187)
+- Natasha Lopez | [natashamlopex](https://github.com/natashamlopex)
+- Santiago Gonzales | [santiagonza21](https://github.com/santiagonza21)
+- James Oram | [spatgetto](https://github.com/spatgetto)
+- Sofie Szkezak | [sszlezak](https://github.com/sszlezak)
 
 ### Rekognition/ML:
-- **William Brandon | TheFunnyPastry (Project Manager)**
-- Sebastian Davalos | Chumboooo
-- Tucker Ball | ThatTower
-- Parker Lee | pjlee03
+- **William Brandon | [TheFunnyPastry](https://github.com/TheFunnyPastry) (Project Manager)**
+- Sebastian Davalos | [Chumboooo](https://github.com/Chumboooo)
+- Tucker Ball | [ThatTower](https://github.com/ThatTower)
+- Parker Lee | [pjlee03](https://github.com/pjlee03)
 
 
 
 ### DevOps:
-- **Tyler Sibley | tylersibley (Project Manager)**
-- **Jorge Fraile Perez | Jfraile05 (Project Manager)**
-- Schneider Philogene | LeSchneider23
-- Amy Chen | Amy-01999
-- Avrey Johns | JohnsAvrey
-- Alex Smith | alexbsmith
-- Colton Bregoff | cbregoffid
+- **Tyler Sibley | [tylersibley](https://github.com/tylersibley) (Project Manager)**
+- **Jorge Fraile Perez | [Jfraile05](https://github.com/Jfraile05) (Project Manager)**
+- Schneider Philogene | [LeSchneider23](https://github.com/LeSchneider23)
+- Amy Chen | [Amy-01999](https://github.com/Amy-01999)
+- Avrey Johns | [JohnsAvrey](https://github.com/JohnsAvrey)
+- Alex Smith | [alexbsmith](https://github.com/alexbsmith)
+- Colton Bregoff | [cbregoffid](https://github.com/cbregoffid)
 
 
 ### Documentation:
 - **Miles Goldberger | [goldy4719](https://github.com/goldy4719) (Project Manager)** 
-- Mónica Burgos Chapparro | monica-burgos
-- James Oran | spatgetto
-- Javier Garcia-Lopez | JaviG-L
+- Mónica Burgos Chapparro | [monica-burgos](https://github.com/monica-burgos)
+- James Oran | [spatgetto](https://github.com/spatgetto)
+- Javier Garcia-Lopez | [JaviG-L](https://github.com/JaviG-L)
 
 
 
