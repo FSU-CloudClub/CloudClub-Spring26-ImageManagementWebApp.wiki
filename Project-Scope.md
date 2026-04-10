@@ -1,4 +1,3 @@
-# Project Scope
 
 ### Functionality
 SmartGallery operates as an intelligent photo gallery. When a user uploads an image, the system triggers an automated process that leverages cloud-based computer vision to generate descriptive tags to be stored in a database. Users can subsequently view their entire collection on a gallery page and utilize these AI-generated tags to filter and locate specific images instantaneously.
