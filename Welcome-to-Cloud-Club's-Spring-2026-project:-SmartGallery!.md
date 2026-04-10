@@ -1,6 +1,6 @@
 Founded in Fall 2024, the AWS Cloud Club at Florida State University bridges computer science fundamentals and real-world applications, currently empowering a growing community of 50 members. The club’s mission is to broaden access to cloud education by providing FSU students with the technical knowledge required to navigate modern AWS environments. 
 
-
+------
 # Project Introduction
 
 ### Purpose & Mission: 
@@ -12,15 +12,64 @@ The semester culminated in a nine-week project that mirrored a professional prod
 For this project, we focused on cost-effective, serverless solutions for media management. This project demonstrates how serverless technology can reduce overhead and increase accessibility for small-scale applications. 
 The goal of this project was to transform the student experience, turning academic curiosity into tangible career capital. By mastering AWS services and enterprise-grade software engineering practices, our members graduate as ready-to-hire professionals capable of solving complex, real-world problems.
 
+-----
+
+# Project Scope
+
+- [Functionality](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Project-Scope#functionality)
+- [Use Cases and Audience](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Project-Scope#use-cases-and-audience)
+- [Security and Infrastructure](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Project-Scope#security-and-infrastructure)
+
+-------
+
+# Project Components
+
+- [Overview](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/_new#overview)
+- [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/_new#prerequisites)
+- [Implementation / Tech Stack](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/_new#implementation--tech-stack)
+
+-----
+
+# AWS Architecture
+- [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#prerequisites)
+- [Implementation Steps](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#implementation-steps)
+-------
+# DevOps Documentation
+- [Cognito Setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/_new#cognito-setup)
+- [S3 Setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/_new#s3-setup)
+- [DynamoDB setup](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/_new#dynamodb-setup)
+
+-----
+# Frontend Overview and Components
 
 
-# [[Project Scope]]
+-----
+# Backend Documentation
 
-- ## [Functionality](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Project-Scope#functionality)
-- ## [Use Cases and Audience](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Project-Scope#use-cases-and-audience)
-- ## [Security and Infrastructure](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/Project-Scope#security-and-infrastructure)
 
-# [[AWS Architecture]]
-- ## [Prerequisites](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#prerequisites)
-- ## [Implementation Steps](https://github.com/FSU-CloudClub/CloudClub-Spring26-ImageManagementWebApp/wiki/AWS-Architecture#implementation-steps)
+
+-----
+# Rekog Documentation
+
+
+
+-----
+# Testing
+
+
+
+
+-----
+# How To Run
+
+
+
+
+-----
+# Contributors
+
+
+
+
+-----
 
