@@ -1,3 +1,4 @@
+# GET /images/{imageId}
 ### Overview
 Retrieve metadata and a temporary download URL for a single specific image belonging to the authenticated user.
 
