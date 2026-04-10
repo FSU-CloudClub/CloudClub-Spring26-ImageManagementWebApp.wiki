@@ -32,7 +32,7 @@ This service provides a REST API for managing user-uploaded images. Metadata is 
 
 ## [[DELETE /image/{imageId}]]
 
-## [[GET health]]
+## [[GET health Endpoint]]
 
 ## [[Authentication Middleware]]
 
