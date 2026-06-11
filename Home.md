@@ -105,6 +105,7 @@ The goal of this project was to transform the student experience, turning academ
 - Sebastian Davalos | [Chumboooo](https://github.com/Chumboooo)
 - Tucker Ball | [ThatTower](https://github.com/ThatTower)
 - Parker Lee | [pjlee03](https://github.com/pjlee03)
+- Javier Garcia-Lopez | [JaviG-L](https://github.com/JaviG-L)
 
 
 
